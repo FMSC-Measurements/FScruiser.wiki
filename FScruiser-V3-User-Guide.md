@@ -1,22 +1,22 @@
 Welcome to the FScruiser wiki!
 
-* Introduction
+# Introduction
    * Relationship with National Cruise
    * History / periodic re-engineering
    * Perspective, scope and marketing - who uses - #crews, other agencies
-* Installation
+# Installation
    * compatible hardware
    * Google Play and accounts
    * file locations on Android
    * desktop icon, multi tasking
 
-* Getting Started
+# Getting Started
    * Main screen, About form
    * Basic navigation
    * Settings - behavior, sounds, etc.
    * cruiser initials
 
-* Data Entry
+# Data Entry
    * tree-based methods (examples of each w/ screen shots: 100, STR, 3P, S3P)
       * the tally ledger
       * insurance trees
@@ -29,7 +29,7 @@ Welcome to the FScruiser wiki!
    * add population
    * log data 
 
-* Data Safety / backups
+# Data Safety / backups
 
 Misc
 * table of cruise methods
@@ -44,6 +44,6 @@ Misc
 Glossary
 Appendices
 
-![test screenshot](https://github.com/FMSC-Measurements/FScruiser/blob/master/Doc/Screenshots/Phone/Android6/treeTallyPage.png)
+![test screenshot](https://github.com/FMSC-Measurements/FScruiser/blob/master/Doc/Screenshots/Phone/Android6/treeTallyPage.png | width=100px)
 
 
