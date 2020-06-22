@@ -44,6 +44,6 @@ Misc
 Glossary
 Appendices
 
-![test screenshot](https://github.com/FMSC-Measurements/FScruiser/blob/master/Doc/Screenshots/Phone/Android6/treeTallyPage.png | width=100px)
+<img src="https://github.com/FMSC-Measurements/FScruiser/blob/master/Doc/Screenshots/Phone/Android6/treeTallyPage.png" alt="Test Screenshot" width="250"/>
 
 
