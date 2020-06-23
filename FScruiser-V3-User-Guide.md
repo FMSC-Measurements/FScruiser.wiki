@@ -1,4 +1,4 @@
-<img src="https://github.com/FMSC-Measurements/FScruiser/blob/master/Doc/FMSC-round-logo.png" alt="FMSC Logo" width="250"/>
+<img src="https://github.com/FMSC-Measurements/FScruiser/blob/master/Doc/FMSC_Round_Logo2.jpg" alt="FMSC Logo" width="250"/>
 
 ## [Introduction](https://github.com/FMSC-Measurements/FScruiser/wiki/Introduction)
    * Relationship with National Cruise
