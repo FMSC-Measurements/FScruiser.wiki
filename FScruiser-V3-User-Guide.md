@@ -1,6 +1,6 @@
 <img src="https://github.com/FMSC-Measurements/FScruiser/blob/master/Doc/FMSC_Round_Logo2.jpg" alt="FMSC Logo" width="250"/>
 
-## [Introduction](https://github.com/FMSC-Measurements/FScruiser/wiki/Introduction)
+# [Introduction](https://github.com/FMSC-Measurements/FScruiser/wiki/Introduction)
    
 # Installation
    * compatible hardware
