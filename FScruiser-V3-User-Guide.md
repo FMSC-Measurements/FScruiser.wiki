@@ -1,9 +1,7 @@
 <img src="https://github.com/FMSC-Measurements/FScruiser/blob/master/Doc/FMSC_Round_Logo2.jpg" alt="FMSC Logo" width="250"/>
 
 ## [Introduction](https://github.com/FMSC-Measurements/FScruiser/wiki/Introduction)
-   * Relationship with National Cruise
-   * History / periodic re-engineering
-   * Perspective, scope and marketing - who uses - #crews, other agencies
+   
 # Installation
    * compatible hardware
    * Google Play and accounts
