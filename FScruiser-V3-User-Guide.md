@@ -7,12 +7,7 @@ Fort Collins, CO
 
 # [Introduction](https://github.com/FMSC-Measurements/FScruiser/wiki/Introduction) 
 # [Installation](https://github.com/FMSC-Measurements/FScruiser/wiki/Installation)
-
-# Getting Started
-   * Main screen, About form
-   * Basic navigation
-   * Settings - behavior, sounds, etc.
-   * cruiser initials
+# [Getting Started](https://github.com/FMSC-Measurements/FScruiser/wiki/Getting-Started)
 
 # Data Entry
    * tree-based methods (examples of each w/ screen shots: 100, STR, 3P, S3P)
