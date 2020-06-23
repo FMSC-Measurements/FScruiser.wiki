@@ -1,6 +1,6 @@
 # Introduction
-* ## Relationship with National Cruise
-* History / periodic re-engineering
-* Perspective, scope and marketing - who uses - #crews, other agencies
+## Relationship with National Cruise
+## History / periodic re-engineering
+## Perspective, scope and marketing - who uses - #crews, other agencies
 
 
