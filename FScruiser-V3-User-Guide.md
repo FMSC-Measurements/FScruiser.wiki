@@ -5,13 +5,8 @@ Washington Office
 Forest Management Service Center  
 Fort Collins, CO
 
-# [Introduction](https://github.com/FMSC-Measurements/FScruiser/wiki/Introduction)
-   
-# Installation
-   * compatible hardware
-   * Google Play and accounts
-   * file locations on Android
-   * desktop icon, multi tasking
+# [Introduction](https://github.com/FMSC-Measurements/FScruiser/wiki/Introduction) 
+# [Installation](https://github.com/FMSC-Measurements/FScruiser/wiki/Installation)
 
 # Getting Started
    * Main screen, About form
